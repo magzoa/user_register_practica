@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">UserRegisterPractica</string>
+    <string name="register_of_user">Register of User</string>
+    <string name="input_user_name">Input user name</string>
+    <string name="input_user_email">Input user email</string>
+    <string name="input_user_password">Input user password</string>
+    <string name="repeat_user_password">Repeat user password</string>
+    <string name="save">Save</string>
+    <string name="error_name">User name is empty</string>
+    <string name="input_email_address_not_is_valid">Input email address not is valid</string>
+    <string name="the_password_does_not_match">The password does not match</string>
+    <string name="password_is_empty_please_complete">Password is empty! Please complete</string>
+</resources>
