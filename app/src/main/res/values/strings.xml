@@ -10,4 +10,5 @@
     <string name="input_email_address_not_is_valid">Input email address not is valid</string>
     <string name="the_password_does_not_match">The password does not match</string>
     <string name="password_is_empty_please_complete">Password is empty! Please complete</string>
+    <string name="nuevo_usuario">Nuevo Usuario</string>
 </resources>

@@ -11,28 +11,25 @@
         android:id="@+id/userListView"
         android:layout_width="0dp"
         android:layout_height="0dp"
-        android:layout_marginStart="1dp"
-        android:layout_marginEnd="328dp"
+
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toStartOf="@+id/addButton"
         app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
     <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/addButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginEnd="26dp"
+        android:layout_marginEnd="25dp"
         android:layout_marginBottom="30dp"
         android:clickable="true"
-        android:contentDescription="Nuevo Usuario"
+
+
+        android:contentDescription="@string/nuevo_usuario"
+        android:onClick="registerUser"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toEndOf="@+id/userListView"
-        app:srcCompat="@drawable/ic_add_user"
-        android:onClick="registerUser"
-
-
-        />
+        app:srcCompat="@drawable/ic_add_user" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
