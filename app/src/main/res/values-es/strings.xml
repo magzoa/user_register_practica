@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Registro de Usuario</string>
+    <string name="register_of_user">Registrar usuarios</string>
+    <string name="input_user_name">Ingresar nombre</string>
+    <string name="input_user_email">Ingresar correo electrónico</string>
+    <string name="input_user_password">Ingresar contraseña</string>
+    <string name="repeat_user_password">Repetir contraseña</string>
+    <string name="save">Guardar</string>
+    <string name="error_name">Nombre de usuario vacio</string>
+    <string name="input_email_address_not_is_valid">Correo no valido</string>
+    <string name="the_password_does_not_match">La contraseña no coincide</string>
+    <string name="password_is_empty_please_complete">La contraseña no puede quedar vacia</string>
+    <string name="nuevo_usuario">Nuevo Usuario</string>
+    <string name="user_save">Usuario guardado!</string>
+    <string name="confirm_delete_user">Confirmación de eliminación de usuario</string>
+</resources>

@@ -5,6 +5,7 @@ import android.os.Bundle;
 import android.util.Patterns;
 import android.view.View;
 import android.widget.EditText;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -80,7 +81,7 @@ UserDao userDao;
         passwordEditText.setText(null);
         repeatPasswordEditText.setText(null);
 
-
+        Toast.makeText(this, R.string.user_save, Toast.LENGTH_SHORT).show();
         finish();
 
 

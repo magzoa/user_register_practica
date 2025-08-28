@@ -1,0 +1,16 @@
+ir a la rama master
+
+git checkout master
+
+git add .
+
+git commit -m "Version rama principal"
+
+git push -u origin master
+
+//Crear una rama para el video
+
+git checkout -b video4
+
+//PASAR DE MASTER A VIDEO 4
+git push -u origin video4
