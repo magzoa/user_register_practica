@@ -85,7 +85,11 @@ public class MainActivity extends AppCompatActivity {
     private void cargarDatos() {
 
         List<User> users=userDao.obtenerTodos();
-        ArrayAdapter adapter=new ArrayAdapter(this, android.R.layout.simple_list_item_1,users);
+        //ArrayAdapter adapter=new ArrayAdapter(this, android.R.layout.simple_list_item_1,users);
+            //Uso del adaptador personalizado.
+        UserAdapter adapter=new UserAdapter(users,this);
+
+
         userListView.setAdapter(adapter);
 
 
